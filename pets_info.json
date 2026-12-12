@@ -2236,6 +2236,14 @@
    "sell_grade": "일반등급",
    "ranking": [
     {
+     "nick": "티베탄",
+     "lv": 141,
+     "atk": 335,
+     "def": 209,
+     "agi": 175,
+     "hp": 1541
+    },
+    {
      "nick": "뚱보",
      "lv": 140,
      "atk": 332,
@@ -2250,14 +2258,6 @@
      "def": 207,
      "agi": 175,
      "hp": 1535
-    },
-    {
-     "nick": "쭈꿈",
-     "lv": 140,
-     "atk": 333,
-     "def": 208,
-     "agi": 175,
-     "hp": 1528
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/8a2480a5e5d87a7335d7c4408e34444c_aJ2sqd3y_29371210b19d2bb8f0a5eb0f185bcb0243a4cd24.webp",
@@ -3240,7 +3240,7 @@
    "sell_grade": "일반등급",
    "ranking": [
     {
-     "nick": "천호",
+     "nick": "똥",
      "lv": 140,
      "atk": 250,
      "def": 233,
@@ -3248,20 +3248,20 @@
      "hp": 1270
     },
     {
-     "nick": "식빵",
+     "nick": "임셕",
      "lv": 140,
-     "atk": 246,
-     "def": 234,
-     "agi": 231,
+     "atk": 247,
+     "def": 233,
+     "agi": 232,
      "hp": 1273
     },
     {
-     "nick": "저승사자",
+     "nick": "큰곰",
      "lv": 140,
-     "atk": 248,
+     "atk": 247,
      "def": 234,
      "agi": 231,
-     "hp": 1263
+     "hp": 1272
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_1LGUvdqt_7a9e31bebf039fca138e3e03491ac02ff76774d8.webp",
@@ -3436,6 +3436,14 @@
    "sell_grade": "일반등급",
    "ranking": [
     {
+     "nick": "더마",
+     "lv": 141,
+     "atk": 296,
+     "def": 184,
+     "agi": 241,
+     "hp": 1347
+    },
+    {
      "nick": "연시은",
      "lv": 140,
      "atk": 297,
@@ -3450,14 +3458,6 @@
      "def": 183,
      "agi": 240,
      "hp": 1339
-    },
-    {
-     "nick": "더마",
-     "lv": 140,
-     "atk": 294,
-     "def": 183,
-     "agi": 240,
-     "hp": 1337
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_cEJa6zp1_0101c3d510217585e5be9d794bbd043be0e5ea6c.webp",
@@ -3502,11 +3502,11 @@
     },
     {
      "nick": "이중구",
-     "lv": 136,
-     "atk": 274,
-     "def": 201,
-     "agi": 233,
-     "hp": 1291
+     "lv": 138,
+     "atk": 278,
+     "def": 204,
+     "agi": 237,
+     "hp": 1310
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_WRFuKOaM_5d1852a017c57c30d3b14a2d608491cc90667b60.webp",
@@ -3649,11 +3649,11 @@
     },
     {
      "nick": "랑찬",
-     "lv": 135,
-     "atk": 227,
-     "def": 293,
-     "agi": 108,
-     "hp": 1477
+     "lv": 136,
+     "atk": 229,
+     "def": 295,
+     "agi": 109,
+     "hp": 1488
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_AtTwCXYG_d1e38aa3036bc7ea028da1c44c751618b552e2fc.webp",
@@ -4539,11 +4539,11 @@
    "ranking": [
     {
      "nick": "은쪽이",
-     "lv": 137,
-     "atk": 287,
-     "def": 279,
-     "agi": 97,
-     "hp": 1587
+     "lv": 140,
+     "atk": 293,
+     "def": 285,
+     "agi": 99,
+     "hp": 1621
     },
     {
      "nick": "하이머",
@@ -4914,20 +4914,20 @@
    "sell_grade": "일반페트",
    "ranking": [
     {
+     "nick": "맘마",
+     "lv": 141,
+     "atk": 287,
+     "def": 236,
+     "agi": 211,
+     "hp": 1413
+    },
+    {
      "nick": "타락파워전사",
      "lv": 140,
      "atk": 285,
      "def": 234,
      "agi": 209,
      "hp": 1407
-    },
-    {
-     "nick": "맘마",
-     "lv": 140,
-     "atk": 285,
-     "def": 234,
-     "agi": 209,
-     "hp": 1403
     },
     {
      "nick": "파리",
@@ -6466,20 +6466,20 @@
    "sell_grade": "일반 등급",
    "ranking": [
     {
+     "nick": "윤유아범",
+     "lv": 140,
+     "atk": 309,
+     "def": 187,
+     "agi": 237,
+     "hp": 1513
+    },
+    {
      "nick": "흑봉",
      "lv": 140,
      "atk": 309,
      "def": 184,
      "agi": 227,
      "hp": 1509
-    },
-    {
-     "nick": "윤유아범",
-     "lv": 138,
-     "atk": 305,
-     "def": 184,
-     "agi": 234,
-     "hp": 1492
     },
     {
      "nick": "미나리나물",
@@ -6532,11 +6532,11 @@
     },
     {
      "nick": "쇽이",
-     "lv": 139,
-     "atk": 325,
-     "def": 313,
+     "lv": 140,
+     "atk": 327,
+     "def": 315,
      "agi": 71,
-     "hp": 1675
+     "hp": 1686
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/a10c03d2acb247b36da7e1da599bb5b5_a0Fp2rjo_500824435dc3991069390178525e44b1d6fc3501.gif",
@@ -8916,20 +8916,20 @@
      "hp": 1482
     },
     {
+     "nick": "큐베",
+     "lv": 126,
+     "atk": 251,
+     "def": 159,
+     "agi": 181,
+     "hp": 1234
+    },
+    {
      "nick": "임금둥",
      "lv": 123,
      "atk": 253,
      "def": 139,
      "agi": 191,
      "hp": 1235
-    },
-    {
-     "nick": "큐베",
-     "lv": 124,
-     "atk": 247,
-     "def": 157,
-     "agi": 178,
-     "hp": 1215
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/dd34d6acbc4981c5d17ba19f5df4a421_ap8fQlEJ_2b8b18933a5be4f815c7872f9506c2db3fd5a3e9.gif",
@@ -10802,12 +10802,12 @@
      "hp": 1486
     },
     {
-     "nick": "ㅁㅏ초",
+     "nick": "디지몬카이저",
      "lv": 140,
      "atk": 310,
      "def": 204,
-     "agi": 221,
-     "hp": 1465
+     "agi": 224,
+     "hp": 1467
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/abacce78448eb708ea51659959d76d35_ft6zmjb2_29bfe17c18800889a221f9d8f706a5eb51094b52.gif",
@@ -13612,7 +13612,7 @@
      "hp": 1492
     },
     {
-     "nick": "Baal",
+     "nick": "김빵귤",
      "lv": 150,
      "atk": 336,
      "def": 203,
@@ -13996,7 +13996,7 @@
      "hp": 1598
     },
     {
-     "nick": "류하",
+     "nick": "박현우",
      "lv": 144,
      "atk": 331,
      "def": 186,
@@ -14087,11 +14087,11 @@
    "ranking": [
     {
      "nick": "기유",
-     "lv": 145,
-     "atk": 337,
-     "def": 236,
-     "agi": 187,
-     "hp": 1603
+     "lv": 146,
+     "atk": 339,
+     "def": 238,
+     "agi": 188,
+     "hp": 1614
     },
     {
      "nick": "베르사유",
@@ -14869,7 +14869,7 @@
    "sell_grade": "1등급",
    "ranking": [
     {
-     "nick": "Lilith",
+     "nick": "색욕",
      "lv": 145,
      "atk": 348,
      "def": 162,
@@ -15364,14 +15364,6 @@
      "def": 230,
      "agi": 202,
      "hp": 1658
-    },
-    {
-     "nick": "€부활€",
-     "lv": 129,
-     "atk": 313,
-     "def": 199,
-     "agi": 179,
-     "hp": 1456
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/2611118ced7875c0e26376e5e8c5bba6_mrxLI1Gb_969632da9ba530cf942ca1d6fb29b6b123a26587.gif",
@@ -15497,11 +15489,11 @@
    "ranking": [
     {
      "nick": "Azazel",
-     "lv": 147,
-     "atk": 329,
-     "def": 199,
-     "agi": 254,
-     "hp": 1457
+     "lv": 149,
+     "atk": 334,
+     "def": 202,
+     "agi": 257,
+     "hp": 1476
     },
     {
      "nick": "유승완",
@@ -16019,7 +16011,7 @@
    "sell_grade": "일반등급",
    "ranking": [
     {
-     "nick": "사토루",
+     "nick": "무림",
      "lv": 145,
      "atk": 331,
      "def": 190,
@@ -16076,7 +16068,7 @@
      "hp": 1638
     },
     {
-     "nick": "사토루",
+     "nick": "무림",
      "lv": 148,
      "atk": 350,
      "def": 200,
@@ -22140,11 +22132,11 @@
     },
     {
      "nick": "무배",
-     "lv": 145,
-     "atk": 344,
-     "def": 208,
-     "agi": 224,
-     "hp": 1635
+     "lv": 146,
+     "atk": 346,
+     "def": 209,
+     "agi": 225,
+     "hp": 1646
     },
     {
      "nick": "순정",
@@ -22695,14 +22687,14 @@
    "ranking": [
     {
      "nick": "르니",
-     "lv": 142,
-     "atk": 335,
-     "def": 192,
-     "agi": 244,
-     "hp": 1563
+     "lv": 143,
+     "atk": 337,
+     "def": 193,
+     "agi": 246,
+     "hp": 1575
     },
     {
-     "nick": "아레스",
+     "nick": "객잔",
      "lv": 141,
      "atk": 332,
      "def": 190,
@@ -23158,14 +23150,6 @@
      "def": 311,
      "agi": 44,
      "hp": 1686
-    },
-    {
-     "nick": "윤재아빠",
-     "lv": 128,
-     "atk": 313,
-     "def": 280,
-     "agi": 39,
-     "hp": 1519
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/e71549095ae03c5a3acda5e10be2b685_f57XBLZJ_bac5121de02e0733dbadb5d58f9fdb4346296bee.webp",
@@ -24432,7 +24416,7 @@
      "hp": 1559
     },
     {
-     "nick": "힘캐",
+     "nick": "얼음",
      "lv": 150,
      "atk": 322,
      "def": 157,
@@ -24636,11 +24620,11 @@
     },
     {
      "nick": "Huls",
-     "lv": 148,
-     "atk": 362,
-     "def": 166,
-     "agi": 278,
-     "hp": 1633
+     "lv": 149,
+     "atk": 365,
+     "def": 167,
+     "agi": 280,
+     "hp": 1643
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/af63579a901e9e7a64405860a85966ce_qohg0N6n_5cb73d830d51268dacfd4b425f086d9b3febf256.webp",
@@ -25991,12 +25975,12 @@
      "hp": 1825
     },
     {
-     "nick": "피보나찌",
+     "nick": "김좌진",
      "lv": 150,
      "atk": 359,
-     "def": 206,
-     "agi": 284,
-     "hp": 1819
+     "def": 207,
+     "agi": 283,
+     "hp": 1823
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/539c138df2fc3e734a9a5c785f114086_GO1yJezU_1863b8693345aa46fba7809533c4ff844c80ca53.webp",
@@ -26662,11 +26646,11 @@
     },
     {
      "nick": "달콩레나",
-     "lv": 147,
-     "atk": 346,
-     "def": 197,
-     "agi": 254,
-     "hp": 1617
+     "lv": 148,
+     "atk": 348,
+     "def": 198,
+     "agi": 255,
+     "hp": 1627
     },
     {
      "nick": "넷카마",
@@ -28956,11 +28940,11 @@
     },
     {
      "nick": "진타",
-     "lv": 145,
-     "atk": 358,
-     "def": 198,
-     "agi": 273,
-     "hp": 1587
+     "lv": 147,
+     "atk": 363,
+     "def": 201,
+     "agi": 276,
+     "hp": 1608
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/a6c2104f518c7b9b919f5139e51e20d2_kRgVXovP_1ae38b2e6e0615a932360f1a948565e8e7865295.webp",
@@ -30335,6 +30319,14 @@
    "sell_grade": "일반",
    "ranking": [
     {
+     "nick": "머루",
+     "lv": 150,
+     "atk": 341,
+     "def": 196,
+     "agi": 273,
+     "hp": 1703
+    },
+    {
      "nick": "Huls",
      "lv": 150,
      "atk": 341,
@@ -30349,14 +30341,6 @@
      "def": 195,
      "agi": 273,
      "hp": 1699
-    },
-    {
-     "nick": "풀이",
-     "lv": 150,
-     "atk": 340,
-     "def": 195,
-     "agi": 273,
-     "hp": 1701
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/1ba6a9e565417644855cc6f0b70d88cc_LQgitoNq_c6738365eaf9b4581a656f9076984566c2325fcf.webp",
@@ -31586,20 +31570,20 @@
      "hp": 1626
     },
     {
-     "nick": "HxHoony",
-     "lv": 150,
-     "atk": 357,
-     "def": 194,
-     "agi": 266,
-     "hp": 1616
+     "nick": "미녀",
+     "lv": 148,
+     "atk": 352,
+     "def": 183,
+     "agi": 261,
+     "hp": 1593
     },
     {
-     "nick": "진격의게이",
-     "lv": 150,
-     "atk": 357,
-     "def": 193,
-     "agi": 266,
-     "hp": 1616
+     "nick": "무림",
+     "lv": 145,
+     "atk": 344,
+     "def": 179,
+     "agi": 256,
+     "hp": 1558
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/b9d50efcb2585e84b6778f03097dc609_V0EKfHt2_f490db9d854175286c1480548bd0e361b5b6ef9f.webp",
@@ -31633,6 +31617,14 @@
      "def": 156,
      "agi": 214,
      "hp": 1379
+    },
+    {
+     "nick": "실실",
+     "lv": 125,
+     "atk": 270,
+     "def": 127,
+     "agi": 210,
+     "hp": 1217
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/b9d50efcb2585e84b6778f03097dc609_P5arUoIm_1f5256b63e0fb9f537ecdf35bccff80f6c56a8a8.webp",
@@ -32582,11 +32574,11 @@
     },
     {
      "nick": "김좌진",
-     "lv": 146,
-     "atk": 324,
-     "def": 207,
-     "agi": 258,
-     "hp": 1549
+     "lv": 147,
+     "atk": 326,
+     "def": 208,
+     "agi": 260,
+     "hp": 1559
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/20b26295bc47855cae96d050f4024718_OPbxuUTN_b640ded8588bc526bc46abc04b8ed379e5b422c8.webp",
@@ -32810,20 +32802,20 @@
      "hp": 1331
     },
     {
-     "nick": "Lilith",
-     "lv": 126,
-     "atk": 303,
-     "def": 162,
+     "nick": "우모",
+     "lv": 129,
+     "atk": 311,
+     "def": 166,
      "agi": 207,
-     "hp": 1286
+     "hp": 1320
     },
     {
-     "nick": "우모",
-     "lv": 126,
-     "atk": 304,
-     "def": 163,
-     "agi": 203,
-     "hp": 1290
+     "nick": "미우",
+     "lv": 128,
+     "atk": 307,
+     "def": 165,
+     "agi": 211,
+     "hp": 1288
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/664311144506fe0f234a9d971d7948b4_r9EVYsHK_910f5dc47bc5a72c1369c7dbaa245a359473b705.webp",
@@ -33659,11 +33651,11 @@
    "ranking": [
     {
      "nick": "수에킷",
-     "lv": 146,
-     "atk": 364,
-     "def": 224,
-     "agi": 202,
-     "hp": 1606
+     "lv": 147,
+     "atk": 367,
+     "def": 226,
+     "agi": 203,
+     "hp": 1616
     },
     {
      "nick": "포이리에",
@@ -33672,6 +33664,14 @@
      "def": 200,
      "agi": 179,
      "hp": 1435
+    },
+    {
+     "nick": "알",
+     "lv": 121,
+     "atk": 305,
+     "def": 187,
+     "agi": 169,
+     "hp": 1335
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/727277952df6165ff09b5c6ce243256d_qf4JHmwX_23e34bfac6ad305c54bbc10514a9034c2b13303c.webp",
@@ -34255,7 +34255,16 @@
    "total_growth": 5.354,
    "rideable": "탑승불가",
    "sell_grade": "일반 등급",
-   "ranking": [],
+   "ranking": [
+    {
+     "nick": "베지터",
+     "lv": 127,
+     "atk": 284,
+     "def": 335,
+     "agi": 83,
+     "hp": 1781
+    }
+   ],
    "image": "https://www.hwansoo.top/data/file/pets/c2ff4d3f9308d603ba3f558ff37c5190_bCT3wNfo_95fb8115ea30eb5843032285ec1630d84ef67f2e.webp",
    "url": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=1010"
   },
@@ -34279,7 +34288,24 @@
    "total_growth": 4.85,
    "rideable": "탑승불가",
    "sell_grade": "일반 등급",
-   "ranking": [],
+   "ranking": [
+    {
+     "nick": "양념반자르반",
+     "lv": 126,
+     "atk": 258,
+     "def": 303,
+     "agi": 76,
+     "hp": 1587
+    },
+    {
+     "nick": "진격의게이",
+     "lv": 124,
+     "atk": 254,
+     "def": 291,
+     "agi": 75,
+     "hp": 1583
+    }
+   ],
    "image": "https://www.hwansoo.top/data/file/pets/c2ff4d3f9308d603ba3f558ff37c5190_Rl4tPiCT_c01f8ddaf7f877a555defe6f4720fbb227a64701.webp",
    "url": "https://www.hwansoo.top/bbs/board.php?bo_table=pets&wr_id=1011"
   },
@@ -34305,20 +34331,20 @@
    "sell_grade": "일반 등급",
    "ranking": [
     {
+     "nick": "이순신",
+     "lv": 135,
+     "atk": 326,
+     "def": 207,
+     "agi": 215,
+     "hp": 1451
+    },
+    {
      "nick": "Lavine",
      "lv": 134,
      "atk": 323,
      "def": 204,
      "agi": 211,
      "hp": 1438
-    },
-    {
-     "nick": "연재아빠",
-     "lv": 130,
-     "atk": 315,
-     "def": 200,
-     "agi": 208,
-     "hp": 1399
     }
    ],
    "image": "https://www.hwansoo.top/data/file/pets/a6d9175dfb40454777f2bf6bc47b186c_WgxHF9E0_6e7e0814cc6689a4ce99712b0867e5f07c5b3c5e.webp",
@@ -34395,11 +34421,19 @@
    "ranking": [
     {
      "nick": "지우개",
-     "lv": 127,
-     "atk": 312,
-     "def": 177,
-     "agi": 219,
-     "hp": 1342
+     "lv": 128,
+     "atk": 315,
+     "def": 178,
+     "agi": 221,
+     "hp": 1352
+    },
+    {
+     "nick": "쌈뽕",
+     "lv": 126,
+     "atk": 308,
+     "def": 174,
+     "agi": 217,
+     "hp": 1327
     },
     {
      "nick": "맘모스",
