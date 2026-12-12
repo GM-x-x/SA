@@ -123,7 +123,7 @@ const ridersOf=id=>Object.keys(CH).filter(c=>CH[c].ids.some(g=>g.includes(id)));
 const dup={};PETS.forEach(p=>dup[p.n]=(dup[p.n]||0)+1);
 const CP=(a,d,g,h)=>Math.floor(a+d+g+h*0.25); // 전투력 = 공+방+순+내구×0.25 (게임 화면 3건으로 검증)
 /* 표준 성장률 대비 차이(+n 추정): 랭킹 스탯 − (초기치 + 성장률×(레벨−1)). 게임 화면 4건 16개 값 중 12개가 일치 */
-const DV=(p,r,i)=>{const d=r[2+i]-(p.b[i]+p.g[i]*(r[1]-1)),n=Math.round(d);return d>=0?'+'+Math.max(1,n):n===0?'±0':String(n)};
+const DV=(p,r,i)=>{const d=r[2+i]-(p.b[i]+p.g[i]*(r[1]-1)),n=Math.ceil(d);return n>0?'+'+n:n===0?'±0':String(n)};
 const dvc=t=>t[0]==='-'?'neg':t==='±0'?'':'pos';
 const GMAX=[0,1,2,3].map(i=>Math.max(...PETS.map(p=>p.g[i])));
 const EL={'지':['#58c27d','#0c1a12'],'수':['#6fb7ff','#0a1a2c'],'화':['#ff8a7a','#2c0e0a'],'풍':['#f2c94c','#2c2208']};
